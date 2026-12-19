@@ -18,6 +18,7 @@ and a few open source ones:
 * [ApiAxle](http://apiaxle.com/)
 * [WSO2](http://wso2.com/api-management/)
 * [API Umbrella](https://apiumbrella.io/)
+* [ai-panel](https://github.com/ai-dashboad/ai-panel)
 
 ### Implements for other case
 
